@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>cue. — 취향 기반 음악 공유 SNS</title>
-  <meta name="description" content="취향 기반 음악 공유 SNS. 좋아하는 곡으로 취향 맞는 사람을 만나보세요." />
+  <title>cue. - 취향으로 연결되는 음악 SNS</title>
+  <meta name="description" content="취향으로 연결되는 음악 SNS. 좋아하는 곡을 나누고, 새 곡을 발견하세요." />
   <meta name="keywords" content="음악 공유, 음악 SNS, 취향 매칭, 플레이리스트 공유, cue" />
   <link rel="canonical" href="https://cue-music.netlify.app" />
   <link rel="preload" as="image" href="/assets/app-icon.png?v=2">
@@ -13,20 +13,20 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/fonts.css">
   <meta property="og:title" content="cue. — 스트리밍 앱이 달라도, 취향은 같으니까" />
-  <meta property="og:description" content="취향 기반 음악 공유 SNS. 좋아하는 곡으로 취향 맞는 사람을 만나보세요." />
+  <meta property="og:description" content="취향으로 연결되는 음악 SNS. 좋아하는 곡을 나누고, 새 곡을 발견하세요." />
   <meta property="og:image" content="https://cue-music.netlify.app/og-image.png?v=2" />
   <meta property="og:url" content="https://cue-music.netlify.app" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="cue. — 스트리밍 앱이 달라도, 취향은 같으니까" />
-  <meta name="twitter:description" content="취향 기반 음악 공유 SNS. 좋아하는 곡으로 취향 맞는 사람을 만나보세요." />
+  <meta name="twitter:description" content="취향으로 연결되는 음악 SNS. 좋아하는 곡을 나누고, 새 곡을 발견하세요." />
   <meta name="twitter:image" content="https://cue-music.netlify.app/og-image.png?v=2" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "cue.",
-    "description": "취향 기반 음악 공유 SNS",
+    "description": "취향으로 연결되는 음악 SNS",
     "operatingSystem": "Android, iOS",
     "applicationCategory": "SocialNetworkingApplication",
     "offers": {
@@ -403,9 +403,9 @@
       스트리밍 앱이 달라도, 취향은 같으니까
     </div>
     <div class="tagline-en"
-         data-ko="좋아하는 곡으로 취향 맞는 사람을 만나보세요."
-         data-en="Find people who share your taste, one song at a time.">
-      좋아하는 곡으로 취향 맞는 사람을 만나보세요.
+         data-ko="좋아하는 곡을 나누고, 새 곡을 발견하세요."
+         data-en="Share the songs you love and discover new ones.">
+      좋아하는 곡을 나누고, 새 곡을 발견하세요.
     </div>
     <div class="buttons">
       <div class="btn-wrap">
@@ -416,7 +416,7 @@
         </a>
       </div>
       <div class="btn-wrap">
-        <a class="btn" href="https://apps.apple.com/kr/app/cue/id6779252040" target="_blank" rel="noopener"
+        <a class="btn" href="https://apps.apple.com/app/id6779252040" target="_blank" rel="noopener"
            data-ko="App Store에서 다운로드"
            data-en="Download on the App Store">
           App Store에서 다운로드
@@ -488,6 +488,10 @@
               data-en="Personalized taste-based recommendations">취향 기반 맞춤 추천</li>
           <li data-ko="30초 프리뷰 즉시 재생"
               data-en="Instant 30-second preview playback">30초 프리뷰 즉시 재생</li>
+          <li data-ko="마음에 드는 곡은 한마디 붙여 리포스트"
+              data-en="Repost songs you love with a comment of your own">마음에 드는 곡은 한마디 붙여 리포스트</li>
+          <li data-ko="초대 코드로 친구 초대"
+              data-en="Invite friends with an invite code">초대 코드로 친구 초대</li>
         </ul>
       </div>
 
@@ -510,8 +514,10 @@
           내 취향에서 출발해 새로운 음악과 사람을 찾아보세요.
         </div>
         <ul class="feature-subs">
-          <li data-ko="아티스트와 앨범을 목록으로 한눈에"
-              data-en="Browse artists and albums as a list">아티스트와 앨범을 목록으로 한눈에</li>
+          <li data-ko="탭별 추천과 아티스트·앨범 그리드"
+              data-en="Picks for each tab, artists and albums in a grid">탭별 추천과 아티스트·앨범 그리드</li>
+          <li data-ko="즐겨찾는 아티스트 모아 보기"
+              data-en="Keep your favorite artists in one place">즐겨찾는 아티스트 모아 보기</li>
           <li data-ko="아티스트·앨범 소개는 위키백과 요약으로"
               data-en="Artist and album info from Wikipedia summaries">아티스트·앨범 소개는 위키백과 요약으로</li>
           <li data-ko="플레이리스트와 유저도 함께 탐색"
@@ -723,6 +729,7 @@
       });
       document.getElementById('lang-btn').textContent = lang === 'ko' ? 'EN' : 'KO';
       document.documentElement.lang = lang;
+      document.title = lang === 'ko' ? 'cue. - 취향으로 연결되는 음악 SNS' : 'cue. - Share Music by Taste';
     }
 
     function toggleLang() {
