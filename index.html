@@ -14,13 +14,15 @@
   <link rel="stylesheet" href="/assets/fonts.css">
   <meta property="og:title" content="cue. — 스트리밍 앱이 달라도, 취향은 같으니까" />
   <meta property="og:description" content="취향으로 연결되는 음악 SNS. 좋아하는 곡을 나누고, 새 곡을 발견하세요." />
-  <meta property="og:image" content="https://cue-music.netlify.app/og-image.png?v=2" />
+  <meta property="og:image" content="https://cue-music.netlify.app/og-image.png?v=3" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
   <meta property="og:url" content="https://cue-music.netlify.app" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="cue. — 스트리밍 앱이 달라도, 취향은 같으니까" />
   <meta name="twitter:description" content="취향으로 연결되는 음악 SNS. 좋아하는 곡을 나누고, 새 곡을 발견하세요." />
-  <meta name="twitter:image" content="https://cue-music.netlify.app/og-image.png?v=2" />
+  <meta name="twitter:image" content="https://cue-music.netlify.app/og-image.png?v=3" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +52,31 @@
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       min-height: 100vh;
+    }
+
+
+    /* Screenshots */
+    .shots {
+      padding: 0 0 120px;
+    }
+    .shots-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 0 max(24px, calc((100vw - 1120px) / 2));
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .shots-track::-webkit-scrollbar { display: none; }
+    .shots-track img {
+      flex: 0 0 auto;
+      width: 240px;
+      height: auto;
+      aspect-ratio: 600 / 1304;
+      border-radius: 18px;
+      scroll-snap-align: center;
+      background: #1b1a19;
     }
 
     /* Hero */
@@ -339,6 +366,8 @@
 
     /* Mobile */
     @media (max-width: 640px) {
+      .shots { padding-bottom: 80px; }
+      .shots-track img { width: 200px; }
       .hero {
         padding: 100px 24px 80px;
       }
@@ -422,6 +451,18 @@
           App Store에서 다운로드
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="shots" aria-label="App screenshots">
+    <div class="shots-track">
+      <img src="/assets/shots/ko/01_feed.webp" data-ko-src="/assets/shots/ko/01_feed.webp" data-en-src="/assets/shots/en/01_feed.webp" alt="cue. 피드 화면" data-ko-alt="cue. 피드 화면" data-en-alt="cue. Feed screen" width="600" height="1304" loading="lazy" decoding="async">
+      <img src="/assets/shots/ko/02_post.webp" data-ko-src="/assets/shots/ko/02_post.webp" data-en-src="/assets/shots/en/02_post.webp" alt="cue. 게시물 화면" data-ko-alt="cue. 게시물 화면" data-en-alt="cue. Post screen" width="600" height="1304" loading="lazy" decoding="async">
+      <img src="/assets/shots/ko/03_explore.webp" data-ko-src="/assets/shots/ko/03_explore.webp" data-en-src="/assets/shots/en/03_explore.webp" alt="cue. 탐색 화면" data-ko-alt="cue. 탐색 화면" data-en-alt="cue. Explore screen" width="600" height="1304" loading="lazy" decoding="async">
+      <img src="/assets/shots/ko/04_trending.webp" data-ko-src="/assets/shots/ko/04_trending.webp" data-en-src="/assets/shots/en/04_trending.webp" alt="cue. 트렌딩 화면" data-ko-alt="cue. 트렌딩 화면" data-en-alt="cue. Trending screen" width="600" height="1304" loading="lazy" decoding="async">
+      <img src="/assets/shots/ko/05_profile.webp" data-ko-src="/assets/shots/ko/05_profile.webp" data-en-src="/assets/shots/en/05_profile.webp" alt="cue. 프로필 화면" data-ko-alt="cue. 프로필 화면" data-en-alt="cue. Profile screen" width="600" height="1304" loading="lazy" decoding="async">
+      <img src="/assets/shots/ko/06_stats.webp" data-ko-src="/assets/shots/ko/06_stats.webp" data-en-src="/assets/shots/en/06_stats.webp" alt="cue. 취향 통계 화면" data-ko-alt="cue. 취향 통계 화면" data-en-alt="cue. Taste stats screen" width="600" height="1304" loading="lazy" decoding="async">
     </div>
   </section>
 
@@ -729,6 +770,10 @@
       });
       document.getElementById('lang-btn').textContent = lang === 'ko' ? 'EN' : 'KO';
       document.documentElement.lang = lang;
+      document.querySelectorAll('[data-ko-src]').forEach(el => {
+        el.src = el.getAttribute('data-' + lang + '-src');
+        el.alt = el.getAttribute('data-' + lang + '-alt');
+      });
       document.title = lang === 'ko' ? 'cue. - 취향으로 연결되는 음악 SNS' : 'cue. - Share Music by Taste';
     }
 
