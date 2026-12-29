@@ -8,7 +8,7 @@
   <meta name="keywords" content="음악 공유, 음악 SNS, 취향 매칭, 플레이리스트 공유, cue" />
   <meta name="theme-color" content="#111010" />
   <link rel="canonical" href="https://cue-music.netlify.app" />
-  <link rel="preload" as="image" href="assets/phones/ko/01_feed.webp">
+  <link rel="preload" as="image" href="assets/phones/ko/hero_feed.webp">
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/urbanist-700.woff2" crossorigin>
   <link rel="icon" type="image/png" href="favicon.png?v=2">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -197,14 +197,13 @@
     .hero-art .v2 { width: 34%; aspect-ratio: 1; left: -4%; bottom: 4%; animation-duration: 18s; }
     .hero-art .phone {
       position: absolute;
-      width: 56%;
+      height: 94%;
+      width: auto;
+      max-width: none;
       left: 50%;
       top: 50%;
-      transform: translate(-50%, -50%);
-      border-radius: 28px;
-      filter: drop-shadow(0 40px 60px rgba(0, 0, 0, .6));
-      -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent);
-              mask-image: linear-gradient(to bottom, #000 88%, transparent);
+      transform: translate(-50%, -50%) rotate(-4deg);
+      filter: drop-shadow(0 40px 60px rgba(0, 0, 0, .65));
     }
 
     /* Marquee strip */
@@ -407,7 +406,6 @@
       .hero-icon { margin-left: auto; margin-right: auto; }
       .buttons { justify-content: center; }
       .hero-art { height: clamp(420px, 110vw, 560px); }
-      .hero-art .phone { width: min(62%, 320px); }
       .show { grid-template-columns: minmax(0, 1fr); }
       .show .show-art, .show.flip .show-art { order: 2; }
       .show-art img { width: min(80%, 340px); }
@@ -461,7 +459,7 @@
         <div class="vinyl v1"></div>
         <div class="vinyl ivory v2"></div>
         <svg class="wave" viewBox="0 0 1000 300" preserveAspectRatio="none"><path d="M0 210 C 160 120, 300 300, 480 210 S 800 60, 1000 150 L 1000 300 L 0 300 Z" fill="#c9ff2f"/></svg>
-        <img class="phone" src="assets/phones/ko/01_feed.webp" data-ko-src="assets/phones/ko/01_feed.webp" data-en-src="assets/phones/en/01_feed.webp" alt="" width="640" height="1113">
+        <img class="phone" src="assets/phones/ko/hero_feed.webp" data-ko-src="assets/phones/ko/hero_feed.webp" data-en-src="assets/phones/en/hero_feed.webp" alt="" width="560" height="1162">
       </div>
     </section>
 
